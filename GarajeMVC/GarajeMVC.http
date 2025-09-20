@@ -1,0 +1,6 @@
+@GarajeMVC_HostAddress = http://localhost:5162
+
+GET {{GarajeMVC_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

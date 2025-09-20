@@ -1,0 +1,28 @@
+﻿@model GarajeMVC.Models.Garaje;
+@{
+    ViewData["Title"] = "Home Page";
+    List<Auto> autosList = Model.GetAutos();
+}
+<h3>Garaje: @Model.GetDescripcion() </h3>
+<table class="table">
+    <tr>
+        <th>Numero</th>
+        <th>Marca</th>
+        <th>Placa</th>
+    </tr>
+    @foreach (var item in autosList)
+    {
+        <tr>
+            <td>
+
+                @Html.DisplayFor(modelItem => item.NumeroAuto)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Marca)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Placa)
+            </td>
+        </tr>
+    }
+</table>
